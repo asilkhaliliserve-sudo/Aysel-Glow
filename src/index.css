@@ -1,0 +1,10 @@
+body {
+  background-color: #fffafa;
+  font-family: Arial, sans-serif;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
