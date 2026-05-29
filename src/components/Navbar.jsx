@@ -10,7 +10,7 @@ function Navbar() {
   const isActive = (path) => location.pathname === path ? 'nav-link active' : 'nav-link'
 
   return (
-    <nav className="ag-navbar navbar navbar-expand-md px-3">
+    <nav className="ag-navbar navbar navbar-expand-md px-3 sticky-top">
       <div className="container-fluid">
         <Link className="navbar-brand" to="/" onClick={close}>
           Aysel Glow

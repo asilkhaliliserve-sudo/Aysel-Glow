@@ -30,7 +30,7 @@ function Result() {
             <h2>{result} Skin</h2>
             <p className="mt-3">{descriptions[result]}</p>
             <div className="mt-4 d-flex flex-wrap gap-2 justify-content-center">
-              <Link to="/routine" className="btn-pink">See Routine</Link>
+              <Link to={`/routine?skin=${result}`} className="btn-pink">See Routine</Link>
               <Link to="/test" className="btn btn-outline-secondary rounded-pill px-4">Retake Test</Link>
             </div>
           </div>
